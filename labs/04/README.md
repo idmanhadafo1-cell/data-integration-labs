@@ -1,6 +1,7 @@
 # Lab 4 · Agentic Coding
 
-- **Partner:** Melissa Kasterin ([Melissakasterin](https://github.com/Melissakasterin))
+- **Pair partner (Tasks 2–7):** Melissa Kasterin
+- **Team (Task 8, `AGENTS.md`):** Esma, Melissa, Muhammed Salih, Tanja
 - **Our pair's repository:** [Melissakasterin/co2-pipeline](https://github.com/Melissakasterin/co2-pipeline)
 - **Our pair's AI usage log:** [co2-pipeline/AI_USAGE.md](https://github.com/Melissakasterin/co2-pipeline/blob/main/AI_USAGE.md)
 - **My team's pull request (`AGENTS.md`):** [Esmaa21/Data-Integration-3.3 #14](https://github.com/Esmaa21/Data-Integration-3.3/pull/14)
